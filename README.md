@@ -23,7 +23,7 @@ Please make sure to update `WIDGET_CONFIGURATIONS` to set things like your openw
 - Background colors
 - Icon
 
-I would also reccommend getting the [GenerateTransparentBackground](https://github.com/yaylinda/scriptable/blob/main/GenerateTransparentBackground.js) script and using the output of that as the background for the Discord Widget. Then you can get a look like the screenshot below:
+I would also recommend getting the [GenerateTransparentBackground](https://github.com/yaylinda/scriptable/blob/main/GenerateTransparentBackground.js) script and using the output of that as the background for the Discord Widget. Then you can get a look like the screenshot below:
 
 ![DiscordWidget](/images/DiscordWidget.png)
 
@@ -59,13 +59,13 @@ Configure the widget set-up on your homescreen, as shown in the below screenshot
 Multiple events for an hour are currently drawn on top of each other. Need to reduce the width of events based on how many are in each hour.
 
 ## DailyLogWidget v2 (AggregatedDailyLogs)
-And updated look to the DailyLogWidget, showing a data grid of activites completed for each day.
+An updated look to the DailyLogWidget, showing a data grid of activities completed for each day.
 
 Features:
-- Customizable list of activites
+- Customizable list of activities
 - Customizable number of days to show in the grid
 - Automatically creates a new log entry for the new day at 5 AM (time is customizable)
-- Clicking on Widget brings up a dialog to update activites completed or not completed
+- Clicking on Widget brings up a dialog to update activities completed or not completed
 - The data for each day is saved in iCloud (JSON format), where the filename is in the format `YYYY_MM_DD`
 
 ![AggregatedDailyLogs](/images/AggregatedDailyLogs.png)
@@ -73,7 +73,7 @@ Features:
 ## DailyLogWidget
 Customizable list of things and colors. Creates a new "log" for each day at 5 AM (time is also customizable for when you want the new day to start). 
 
-Click on the Widget to bring up a dialog to update things you've completed for the day. The data for each day is saved in iCloud (JSON format), in it's own file, where the filename name is in the format `YYYY-MM-DD`.
+Click on the Widget to bring up a dialog to update things you've completed for the day. The data for each day is saved in iCloud (JSON format), in its own file, where the filename is in the format `YYYY-MM-DD`.
 
 ![DailyLogWidget](/images/DailyLogWidgetPreview.gif)
 
